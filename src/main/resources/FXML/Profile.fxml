@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.ProfileController">
+    <center>
+        <VBox alignment="CENTER" spacing="10">
+         <Accordion />
+            <Label text="Change your username" />
+            <TextField fx:id="newUsername" alignment="CENTER" maxWidth="200" promptText="New username" />
+            <Button mnemonicParsing="false" onMouseClicked="#changeUsername" text="change username" />
+            <Label text="Change your password" />
+            <TextField fx:id="newPassword" alignment="CENTER" maxWidth="200" promptText="New password" />
+            <PasswordField fx:id="password" alignment="CENTER" maxWidth="200" promptText="password" />
+            <Button mnemonicParsing="false" onMouseClicked="#changePasssword" text="change password" />
+            <HBox alignment="CENTER" spacing="10">
+                <Button mnemonicParsing="false" onMouseClicked="#logout" text="Logout" />
+                <Button mnemonicParsing="false" onMouseClicked="#deleteAccount" text="Delete account" />
+            </HBox>
+            <Button mnemonicParsing="false" onMouseClicked="#goToAvatarMenu" text="Go to avatar menu" />
+            <Button mnemonicParsing="false" onMouseClicked="#back" text="back" />
+        </VBox>
+    </center>
+
+</BorderPane>

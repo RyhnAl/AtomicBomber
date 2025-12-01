@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.ShowAvatarController">
+    <center>
+        <VBox alignment="CENTER" spacing="10">
+            <Label text="your avatar:" textFill="#f20775">
+            <font>
+               <Font name="Lucida Bright" size="20.0" />
+            </font></Label>
+            <ImageView fx:id="avatar" />
+            <Button mnemonicParsing="false" onMouseClicked="#back" text="back" />
+        </VBox>
+    </center>
+</BorderPane>

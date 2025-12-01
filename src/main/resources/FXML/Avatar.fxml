@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.AvatarController">
+        <center>
+            <VBox alignment="CENTER" spacing="10">
+                <Button mnemonicParsing="false" onMouseClicked="#randomAvatar" text="Random Avatar" />
+                <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="20">
+                    <children>
+                       <ImageView fitHeight="150.0" fitWidth="200.0" onMouseClicked="#setAvatar" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@../Images/Avatar10.png" />
+                  </image></ImageView>
+                       <ImageView fitHeight="150.0" fitWidth="200.0" onMouseClicked="#setAvatar" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@../Images/Avatar2.PNG" />
+                  </image></ImageView>
+                       <ImageView fitHeight="150.0" fitWidth="200.0" onMouseClicked="#setAvatar" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@../Images/Avatar3.png" />
+                  </image></ImageView>
+                    </children>
+                </HBox>
+                <Label alignment="CENTER" text="Select the file from Windows:" />
+                <Button alignment="CENTER" mnemonicParsing="false" onMouseClicked="#openWindows" text="Open windows" />
+                <Button alignment="CENTER" mnemonicParsing="false" onMouseClicked="#openNewWindows" text="drop and drag" />
+                <Button alignment="CENTER" mnemonicParsing="false" onMouseClicked="#back" text="back" />
+            </VBox>
+        </center>
+</BorderPane>

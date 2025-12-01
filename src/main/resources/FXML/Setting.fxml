@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.SettingController">
+    <center>
+        <VBox alignment="CENTER" spacing="10">
+            <Label alignment="CENTER" text="choose the hardship level:" textFill="#e70606">
+            <font>
+               <Font name="Fira Code Regular" size="14.0" />
+            </font></Label>
+            <HBox alignment="CENTER" spacing="10">
+                <VBox alignment="CENTER" spacing="10">
+                    <Label alignment="CENTER" text="easy:" />
+                    <Button mnemonicParsing="false" onMouseClicked="#setLevel1" text="Level-1" />
+                </VBox>
+                <VBox alignment="CENTER" spacing="10">
+                    <Label alignment="CENTER" text="average:" />
+                    <Button mnemonicParsing="false" onMouseClicked="#setLevel2" text="Level-2" />
+                </VBox>
+                <VBox alignment="CENTER" spacing="10">
+                    <Label alignment="CENTER" text="hard:" />
+                    <Button mnemonicParsing="false" onMouseClicked="#setLevel3" text="Level-3" />
+                </VBox>
+            </HBox>
+            <Label alignment="CENTER" text="mute the game sound:" textFill="#73726b">
+            <font>
+               <Font size="14.0" />
+            </font></Label>
+            <Button mnemonicParsing="false" onMouseClicked="#mute" text="mute" />
+            <Label alignment="CENTER" text="Black and white:" textFill="#847979">
+            <font>
+               <Font size="14.0" />
+            </font></Label>
+            <Button mnemonicParsing="false" onMouseClicked="#blackAndWhite" text="B &amp; W" />
+            <Label alignment="CENTER" text="Changing the game control buttons:" textFill="#817474">
+            <font>
+               <Font size="14.0" />
+            </font></Label>
+            <Button mnemonicParsing="false" onMouseClicked="#changeButtons" text="change buttons" />
+            <Button mnemonicParsing="false" onMouseClicked="#back" text="back" />
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.ScoreBordController">
+    <center>
+        <VBox alignment="CENTER" spacing="10">
+            <Label alignment="CENTER" text="Rankings!">
+            <font>
+               <Font name="Bell MT" size="27.0" />
+            </font></Label>
+            <Label alignment="CENTER" text="Ranking based on score:" />
+            <Button mnemonicParsing="false" onMouseClicked="#scoreRank" text="Score Rank" />
+            <Label alignment="CENTER" text="Ranking based on number of kills:" />
+            <Button mnemonicParsing="false" onMouseClicked="#killsRank" text="kills Rank" />
+            <Label alignment="CENTER" text="Ranking based on hardship level:" />
+            <Button mnemonicParsing="false" onMouseClicked="#hardshipLevelRank" text="hardship Rank" />
+            <Label alignment="CENTER" text="Ranking based on  accuracy:" />
+            <Button mnemonicParsing="false" onMouseClicked="#accuracyRank" text="accuracy Rank" />
+            <Button mnemonicParsing="false" onMouseClicked="#back" text="back" />
+        </VBox>
+    </center>
+</BorderPane>
